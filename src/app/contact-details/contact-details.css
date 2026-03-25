@@ -1,0 +1,40 @@
+
+.navbar {
+  background-color: #c9c8e3;
+  padding: 10px 40px;
+  font-size: 20px;
+}
+
+.form-container {
+  width: 400px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.form-container h1 {
+  color: #2f2fa2;
+  margin-bottom: 20px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+textarea {
+  height: 80px;
+}
+
+
+button {
+  background-color: #2f2fa2;
+  color: white;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}

@@ -1,0 +1,81 @@
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #c9c8e3;
+  padding: 10px 40px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.login-btn {
+  background-color: #2f2fa2;
+  color: white;
+  border: none;
+  padding: 6px 18px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f5f5f5;
+  height: 90vh;
+}
+
+.hero h1 {
+  color: #2f2fa2;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.start-btn {
+  background-color: #2f2fa2;
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Steps */
+.steps {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background-color: #dcdcf0;
+  padding: 15px;
+  border-radius: 15px;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.circle {
+  background-color: #2f2fa2;
+  color: white;
+  border-radius: 50%;
+  padding: 6px 12px;
+  font-size: 14px;
+}

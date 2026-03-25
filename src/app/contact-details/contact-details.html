@@ -1,0 +1,21 @@
+<div class="navbar">
+  <div class="logo">Passport Services</div>
+</div>
+
+<div class="form-container">
+  <h1>Contact Details</h1>
+
+  <form (ngSubmit)="submitForm()">
+
+    <input type="text" placeholder="Full Name" [(ngModel)]="user.name" name="name" required />
+
+    <input type="email" placeholder="Email Address" [(ngModel)]="user.email" name="email" required />
+
+    <input type="text" placeholder="Mobile Number" [(ngModel)]="user.phone" name="phone" required />
+
+    <textarea placeholder="Address" [(ngModel)]="user.address" name="address"></textarea>
+
+    <button type="button" routerLink="/upload">Next</button>
+
+  </form>
+</div>

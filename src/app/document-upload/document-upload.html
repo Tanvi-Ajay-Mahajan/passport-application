@@ -1,0 +1,39 @@
+<div class="navbar">
+  <div class="logo">Passport Services</div>
+</div>
+
+<div class="main-container">
+
+  <h1>Upload Your Documents</h1>
+  <p class="subtitle">
+    Please upload the required documents for verification
+  </p>
+
+  <div class="card">
+
+
+    <div class="upload-item">
+      <label>Aadhaar Card</label>
+      <input type="file" (change)="onFileSelect($event, 'Aadhaar')" />
+    </div>
+
+  
+    <div class="upload-item">
+      <label>Passport Size Photo</label>
+      <input type="file" (change)="onFileSelect($event, 'Photo')" />
+    </div>
+
+
+    <div class="upload-item">
+      <label>Address Proof</label>
+      <input type="file" (change)="onFileSelect($event, 'Address')" />
+    </div>
+
+   
+    <button class="submit-btn" (click)="submitDocuments()">
+      Submit Documents
+    </button>
+
+  </div>
+
+</div>
